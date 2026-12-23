@@ -1,0 +1,50 @@
+# Unreal Engine 5.9 - PrimalTribes (code/config/docs only repo)
+# Content and build output live on the Windows machine Keira, not in this repo.
+
+# Unreal generated / heavy folders
+Content/
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+Platforms/
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# IDE / project files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.user
+
+# Backups, logs, temp
+*.log
+*.tmp
+*.bak
+*.bak*
+
+# Unreal assets (never commit binaries here)
+*.uasset
+*.umap
+*.pak
+*.utoc
+*.ucas
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Keira project folders outside the code-only repo
+Docs/
+Plugins/
+Scripts/
+SourceArt/
+Source_backup*/
